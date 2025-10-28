@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Condition__c</fullName>
+    <label>Condition</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>New</fullName>
+                <default>false</default>
+                <label>New</label>
+            </value>
+            <value>
+                <fullName>Renovated</fullName>
+                <default>false</default>
+                <label>Renovated</label>
+            </value>
+            <value>
+                <fullName>Requires Maintenance</fullName>
+                <default>false</default>
+                <label>Requires Maintenance</label>
+            </value>
+            <value>
+                <fullName>Under Renovation</fullName>
+                <default>false</default>
+                <label>Under Renovation</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
